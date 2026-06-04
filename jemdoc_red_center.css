@@ -1,0 +1,190 @@
+/* LAMDA-style jemdoc theme with restrained responsive refinements. */
+
+body {
+  margin: 0;
+  padding: 0 0 20px;
+  background: #ffffff;
+  color: #222222;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+#layout-content {
+  width: min(1000px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 0 16px;
+  background: #ffffff;
+  text-align: left;
+}
+
+a {
+  color: #224b8d;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  border-bottom: 1px dotted #808080;
+}
+
+#toptitle {
+  margin-bottom: 1.5em;
+  padding-bottom: 0.2em;
+  border-bottom: 3px double #808080;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0.7em;
+  margin-bottom: 0.3em;
+  padding-top: 0.5em;
+  padding-bottom: 0.2em;
+  border-bottom: 1px solid #aaaaaa;
+  font-family: Georgia, serif;
+  line-height: 1.1;
+}
+
+h1 {
+  color: #800000;
+  font-size: 165%;
+}
+
+h2 {
+  color: #800000;
+  padding-top: 0.8em;
+  font-size: 125%;
+}
+
+h3 {
+  border-bottom: none;
+  color: #000000;
+  font-size: 110%;
+}
+
+#toptitle h1 {
+  margin-top: 0.5em;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0.1em;
+  border-bottom: none;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 0.8em;
+  padding: 0;
+}
+
+ul,
+ol,
+dl {
+  margin-top: 0.2em;
+  margin-bottom: 0.8em;
+  padding-top: 0;
+}
+
+ul {
+  list-style-position: outside;
+  list-style-type: square;
+}
+
+li p {
+  margin-bottom: 0.3em;
+}
+
+table.imgtable {
+  border: none;
+  border-collapse: separate;
+}
+
+table.imgtable td {
+  padding: 4px 8px;
+  border: none;
+  text-align: left;
+  vertical-align: top;
+}
+
+table.imgtable td:first-child {
+  padding-left: 0;
+}
+
+table.imgtable td:last-child {
+  padding-right: 0;
+}
+
+table.imgtable img {
+  max-width: 100%;
+  object-fit: contain;
+}
+
+#footer {
+  margin-top: 2em;
+  padding-top: 0.2em;
+  border-top: 1px solid #c0c0c0;
+  color: #cd4f39;
+  font-size: small;
+}
+
+#footer-text {
+  float: right;
+  padding-bottom: 8px;
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 15px;
+  }
+
+  #layout-content {
+    width: min(100% - 24px, 620px);
+    padding: 0;
+  }
+
+  table.imgtable,
+  table.imgtable tbody,
+  table.imgtable tr,
+  table.imgtable td {
+    display: block;
+    width: auto;
+  }
+
+  table.imgtable td {
+    padding: 4px 0;
+  }
+
+  table.imgtable td:first-child {
+    text-align: center;
+  }
+
+  table.imgtable td:first-child img {
+    width: min(230px, 72vw);
+    height: auto;
+  }
+
+  table.imgtable td:last-child {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  table.imgtable td:last-child p {
+    margin-bottom: 0;
+  }
+
+  table.imgtable td:last-child img {
+    width: auto;
+    max-width: 42vw;
+    height: auto;
+    max-height: 112px;
+  }
+
+  #footer-text {
+    float: none;
+    text-align: right;
+  }
+}
